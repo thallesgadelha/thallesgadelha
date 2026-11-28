@@ -21,4 +21,4 @@ Currently exploring LLMs, RAG, AI Agents and Distributed Systems.
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=python,java,cpp,php,ts,spring,laravel,angular,postgres,docker,rabbitmq)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,cpp,python,php,ts,spring,laravel,angular,postgres,docker,rabbitmq)](https://skillicons.dev)
